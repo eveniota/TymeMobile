@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F11"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TymeMobile"
+            android:textColor="#FAFAFA"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="24dp"
+            android:text="Syncs Android screen time hourly to meapi"
+            android:textColor="#A1A1AA"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/permission_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Usage Access: checking..."
+            android:textColor="#D4D4D8"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/permission_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#27272A"
+            android:text="Grant Usage Access"
+            android:textColor="#FAFAFA" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Server URL"
+            android:textColor="#D4D4D8"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/server_url_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#18181B"
+            android:hint="https://meapi.eastasia.cloudapp.azure.com"
+            android:inputType="textUri"
+            android:padding="12dp"
+            android:textColor="#FAFAFA"
+            android:textColorHint="#71717A"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="API Key"
+            android:textColor="#D4D4D8"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/api_key_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#18181B"
+            android:hint="Matches API_KEY on server"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#FAFAFA"
+            android:textColorHint="#71717A"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/sync_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6366F1"
+            android:text="Save &amp; Sync Now"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Not synced yet."
+            android:textColor="#A1A1AA"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+</ScrollView>
